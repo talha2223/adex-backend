@@ -1,0 +1,13 @@
+{
+  "name": "adex-backend",
+  "version": "1.0.0",
+  "description": "A-Dex Android Control Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "setup": "npm install",
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
